@@ -1,0 +1,19 @@
+
+# Maven build output
+**/target/
+
+# macOS files
+.DS_Store
+
+# Local IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Environment files that may contain credentials
+.env
+.env.*
+!.env.example
+
+# Local logs
+*.log
